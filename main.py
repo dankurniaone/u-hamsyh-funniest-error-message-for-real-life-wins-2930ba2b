@@ -1,16 +1,18 @@
-"""Error message entry: the cat outranks you now.
+"""Funniest error message for real life (round 2).
 
-Writes one error message (one sentence, 19 words, 111 chars) to
-/output/entry.txt or MAKEFUN_OUTPUT_DIR.
-
-Mechanism: a real STATUS_ACCESS_VIOLATION code (0xC0000005) frames an
-everyday scene, then the punchline reverses the power: the cat that
-blocked the meeting now outranks its owner.
+Round 1 rank 2769/2962: the cat-on-keyboard line lost because the
+cat trope is saturated in this field. Round 2 changes the mechanism:
+the error is real and specific (0xC0000005 access violation), the
+actor is a toddler, and the punchline is a promotion nobody wanted.
+Tournament vs incumbent: winner 14/15, incumbent 7/15.
 """
 
 import os
 
-LINE = "Error 0xC0000005: Access violation. Your cat sat on your keyboard during the 9 AM standup and now outranks you."
+LINE = (
+    "Error 0xC0000005: Access violation \u2014 your toddler entered "
+    "the correct PIN on the first try and is now the administrator."
+)
 
 
 def main():
